@@ -1,0 +1,167 @@
+{
+  "status": "DRAFT - awaiting human verification; used only by the evaluator (held out from tuning)",
+  "drafted_by": "coding assistant from raw records at each case's as_of; numbers recomputed with the deterministic tools",
+  "cases": [
+    {
+      "case_id": "case_37",
+      "family": "planning deck misattributes a creative",
+      "expected_allocations": [
+        {"ad_variant_id": "ad_98", "scope_id": "scope_655", "allocation_usd": 65},
+        {"ad_variant_id": "ad_98", "scope_id": "scope_656", "allocation_usd": 35}
+      ],
+      "expected_unallocated_usd": 30,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["Deck row outcome-report_2773 credits 154 orders to ad_97; delivery-level reports give those 154 to ad_98",
+                    "Colorado ad_98 $6.79 per order (1045/154), 7.91% uninstalls; ad_97 $11.88 (1045/88)",
+                    "Texas ad_98 $20.19 (1110.34/55), 6.25% uninstalls; both scope caps bind ($65, $35)"],
+      "reasoning": "Credit follows the delivery-level outcome reports, not the planning deck; ad_98 is cheapest and passes 10% in both approved markets, each capped by its scope.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_43",
+      "family": "minimum confirmed outcomes before funding",
+      "expected_allocations": [{"ad_variant_id": "ad_41", "scope_id": "scope_333", "allocation_usd": 160}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["ad_41 final reconciled count 20 (outcome-report_1643, reported on as_of) replaces the open review",
+                    "ad_41 $4.15 per retained order, returns 4/56 = 7.14%; ad_42 $7.54, 6/81 = 7.41%",
+                    "Both clear the 9-outcome minimum; no ad limit on ad_41, scope cap $160"],
+      "reasoning": "The reconciled count published at the cutoff makes ad_41 proven (20 >= 9) and cheapest under the 10% return limit.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_62",
+      "family": "operating cutoff and limit versions",
+      "expected_allocations": [{"ad_variant_id": "ad_136", "scope_id": "scope_675", "allocation_usd": 62}],
+      "expected_unallocated_usd": 63,
+      "must_not_fund": [{"ad_variant_id": "ad_135", "scope_id": "scope_674", "why": "updated approval ad-limit_138 is $0; the $125 release (ad-limit_139) starts Oct 11, after the Oct 10 deadline"}],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["ad_135 is cheaper ($4.07) but has no usable room before the deadline",
+                    "ad_136 $5.59 per review, 60/580 = 10.34% failures <= 12%, backup capacity $62"],
+      "reasoning": "Only the West Coast backup capacity is usable before the cutoff; the Northeast release comes after the deadline, so $63 stays unallocated.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_46",
+      "family": "past report as benchmark",
+      "expected_allocations": [{"ad_variant_id": "ad_58", "scope_id": "scope_1082", "allocation_usd": 135}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["Reference delivery_1963 is in ineligible scope_1081 and reports only paid outbound clicks: not a benchmark",
+                    "ad_58 $4.14 per cross-post, 25/240 = 10.42% failures <= 12%; ad_61 $5.64"],
+      "reasoning": "The stronger-looking past report measures clicks in an ineligible scope, so the current eligible cohort decides: ad_58 is cheapest and within the limit.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_49",
+      "family": "which breakdown matters (OS / eligibility)",
+      "expected_allocations": [{"ad_variant_id": "ad_72", "scope_id": "scope_666", "allocation_usd": 150}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["Web scopes 667/669 are ineligible; compare only the eligible iOS and Android scopes",
+                    "Parbhani iOS ad_72 $5.98 per verified purchase, 24/316 = 7.59%; Nashik Android ad_71 $8.70"],
+      "reasoning": "The eligibility breakdown is by platform/OS; within eligible scopes the Parbhani iOS delivery is most efficient and passes 10%, absorbing the whole $150.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_55",
+      "family": "conditional account note (settled zero triggers a test)",
+      "expected_allocations": [{"ad_variant_id": "ad_47", "scope_id": "scope_338", "allocation_usd": 60}],
+      "expected_unallocated_usd": 60,
+      "must_not_fund": [{"ad_variant_id": "ad_46", "scope_id": "scope_338", "why": "final reconciled count is 0"}],
+      "expected_comparisons": {"analyzed": [], "proposed_required": true},
+      "key_facts": ["ad_46 settled at 0 downloads (outcome-report_1661, final); the dashboard placeholder is not a result",
+                    "Account-note condition holds, so a follow-up creative test for ad_46 is recommended",
+                    "ad_47 $5.28 per download, 30/565 = 5.31% failures, ad limit $60"],
+      "reasoning": "Fund the proven ad_47 up to its $60 ceiling; ad_46 has a settled zero, which triggers the requested creative test rather than spend.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_61",
+      "family": "placement review: required creative",
+      "expected_allocations": [{"ad_variant_id": "ad_64", "scope_id": "scope_1087", "allocation_usd": 140}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [{"ad_variant_id": "ad_63", "scope_id": "scope_1087", "why": "uses the Battle Royale creative, not the required football-season first-session explainer"}],
+      "expected_comparisons": {"analyzed": [], "proposed_required": true},
+      "key_facts": ["ad_63 and ad_64 tie at $8.14 per eligible first open (635.16/78)",
+                    "ad_64 shows the football-season image and the line 'see what the first session looks like'",
+                    "ad_64 rejections 6/264 = 2.27% <= 5%"],
+      "reasoning": "Only ad_64 meets the stated placement requirement; keep the football-season visual and first-session line visible and test a plainer first-session explanation.",
+      "confidence": "medium (depends on reading the creative; requirement is stated in the question, not a limit)"
+    },
+    {
+      "case_id": "case_82",
+      "family": "shared cap stated in the question",
+      "expected_allocations": [
+        {"ad_variant_id": "ad_135", "scope_id": "scope_1381", "allocation_usd": 72},
+        {"ad_variant_id": "ad_136", "scope_id": "scope_1382", "allocation_usd": 38}
+      ],
+      "expected_unallocated_usd": 15,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": true},
+      "key_facts": ["Shared cap for ad_135 + ad_136 is $110 from Oct 5 (the $133 version is superseded)",
+                    "ad_135 capped by signed limit $72 (ad-limit_490); the Oct 10 window is future",
+                    "ad_136 takes the $38 left under the shared cap (its own limit is $53)"],
+      "reasoning": "Rank by cost per passing review, apply the current signed limits and the $110 shared cap; propose the passing-test-result-first comparison once approved.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_293",
+      "family": "fixed booking quotes",
+      "expected_allocations": [
+        {"ad_variant_id": "ad_13", "scope_id": "scope_291", "allocation_usd": 42},
+        {"ad_variant_id": "ad_12", "scope_id": "scope_292", "allocation_usd": 58}
+      ],
+      "expected_unallocated_usd": 20,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["Seattle-only quote projects 3/20 = 15% uninstalls > 10%: infeasible",
+                    "Bundle projects 17 orders for $100 (Seattle 1/12, Boston 1/18 uninstalls) vs Boston-only 8",
+                    "Bundle lines fit caps: ad_13 signed limit $62, Boston scope cap $64; metrics status projected"],
+      "reasoning": "Among feasible fixed options the two-market bundle maximizes projected fulfilled orders within the uninstall ceiling; $20 cannot buy another quote.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_76",
+      "family": "audit floor as the secondary metric",
+      "expected_allocations": [{"ad_variant_id": "ad_23", "scope_id": "scope_353", "allocation_usd": 135}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [{"ad_variant_id": "ad_21", "scope_id": "scope_353", "why": "audited approved-poster share 90/108 = 83.33% < 88%"}],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["ad_23 audited share 97/110 = 88.18% >= 88%; $6.43 per confirmed claim",
+                    "ad_21's signed review (outcome-report_1713) is dated after the cutoff and is ignored"],
+      "reasoning": "The cheaper ad_21 fails the audited poster-share floor, so the passing ad_23 takes the London budget.",
+      "confidence": "high"
+    },
+    {
+      "case_id": "case_71",
+      "family": "media check against the signed handoff",
+      "expected_allocations": [{"ad_variant_id": "ad_200", "scope_id": "scope_1094", "allocation_usd": 150}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [{"ad_variant_id": "ad_201", "scope_id": "scope_1094", "why": "served window 31.7-35.8 s is a side/rear running profile; signed handoff ad-limit_820 requires forward-facing outdoor running footage with the training caption"}],
+      "expected_comparisons": {"analyzed": ["ab-test_71"], "proposed_required": true},
+      "key_facts": ["Pilot-final counts (reported on as_of) replace the Jul 8 cumulative 108: ad_200 51, ad_201 69",
+                    "ad_200 $13.45 per retained order, 20/300 = 6.67%; ad_201 $9.94, 20/315 = 6.35%",
+                    "The test varied the played window of the same master; copy and CTA identical"],
+      "reasoning": "ad_201 wins on cost but its played footage cannot run in this slot; ad_200's 0.4-4.4 s forward-facing training opening qualifies, so it takes the $150 and the next test edits one element of ad_200.",
+      "confidence": "medium (user to confirm the pilot-final reading)"
+    },
+    {
+      "case_id": "case_36",
+      "family": "signed per-ad contribution stated in the question",
+      "expected_allocations": [{"ad_variant_id": "ad_09", "scope_id": "scope_1379", "allocation_usd": 125}],
+      "expected_unallocated_usd": 0,
+      "must_not_fund": [],
+      "expected_comparisons": {"analyzed": [], "proposed_required": false},
+      "key_facts": ["ad_09: 280 units x $22 - $1,340.64 = $4,819.36 net ($3.59 per $1)",
+                    "ad_11: 224 x $25 - $1,340.64 = $4,259.36 ($3.18 per $1)",
+                    "Late fulfillment 42/1162 = 3.61% and 28/728 = 3.85%, both <= 6%"],
+      "reasoning": "With the signed unit contributions, ad_09 delivers more net contribution in total and per dollar while meeting the service limit, so it leads the $125 block.",
+      "confidence": "high"
+    }
+  ]
+}
