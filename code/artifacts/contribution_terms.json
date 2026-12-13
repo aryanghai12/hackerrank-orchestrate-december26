@@ -1,0 +1,194 @@
+{
+ "0141e46a9d911b8af3ab": {
+  "contribution_per_outcome_usd": 7.1,
+  "basis": "before_incentive",
+  "booking_price_usd": 135.0,
+  "applies_to_current_booking": true
+ },
+ "0b500de0c97f0f585d77": {
+  "contribution_per_outcome_usd": 5.85,
+  "basis": "before_incentive",
+  "booking_price_usd": 135.0,
+  "applies_to_current_booking": true
+ },
+ "13f1223b7c5e3654fb35": {
+  "contribution_per_outcome_usd": 27.85,
+  "basis": "before_incentive",
+  "booking_price_usd": 125.0,
+  "applies_to_current_booking": true
+ },
+ "1559561b28091b2ef8d1": {
+  "contribution_per_outcome_usd": 11.45,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "25788037fa4f7d9033e1": {
+  "contribution_per_outcome_usd": 8.35,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "376898742aab40033230": {
+  "contribution_per_outcome_usd": 10.5,
+  "basis": "before_incentive",
+  "booking_price_usd": 150.0,
+  "applies_to_current_booking": true
+ },
+ "3a366f18b93ea1606b71": {
+  "contribution_per_outcome_usd": 7.45,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "4329e4de9a27fbc2eb10": {
+  "contribution_per_outcome_usd": 20.05,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "56748023642e06c2080c": {
+  "contribution_per_outcome_usd": 17.8,
+  "basis": "before_incentive",
+  "booking_price_usd": 125.0,
+  "applies_to_current_booking": true
+ },
+ "5aace6269777dd453980": {
+  "contribution_per_outcome_usd": 8.25,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "65a4a53ec849062885fc": {
+  "contribution_per_outcome_usd": 28.0,
+  "basis": "before_incentive",
+  "booking_price_usd": 125.0,
+  "applies_to_current_booking": true
+ },
+ "6c02f8bd21aeceb0ea5b": {
+  "contribution_per_outcome_usd": 13.85,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "701f703b1c8586cc6ce2": {
+  "contribution_per_outcome_usd": 6.75,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ },
+ "7874c3757e2ed6fc3b88": {
+  "contribution_per_outcome_usd": 30.25,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "809c6ad96377e0640c09": {
+  "contribution_per_outcome_usd": 9.4,
+  "basis": "before_incentive",
+  "booking_price_usd": 150.0,
+  "applies_to_current_booking": true
+ },
+ "84892b8e56d173ac9a12": {
+  "contribution_per_outcome_usd": 9.4,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ },
+ "902cd1be925d0ec54b2f": {
+  "contribution_per_outcome_usd": null,
+  "basis": "unspecified",
+  "booking_price_usd": null,
+  "applies_to_current_booking": true
+ },
+ "959d50bb59e79a1cc7be": {
+  "contribution_per_outcome_usd": 8.15,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ },
+ "9c653961c64b9e0d5150": {
+  "contribution_per_outcome_usd": 7.4,
+  "basis": "before_incentive",
+  "booking_price_usd": 150.0,
+  "applies_to_current_booking": true
+ },
+ "a0155dd7e1cc9585110b": {
+  "contribution_per_outcome_usd": 18.0,
+  "basis": "before_incentive",
+  "booking_price_usd": 125.0,
+  "applies_to_current_booking": true
+ },
+ "a30f235316bb50df6a6c": {
+  "contribution_per_outcome_usd": 6.3,
+  "basis": "before_incentive",
+  "booking_price_usd": 135.0,
+  "applies_to_current_booking": true
+ },
+ "a3bb2b86030ad8341a9b": {
+  "contribution_per_outcome_usd": 6.0,
+  "basis": "before_incentive",
+  "booking_price_usd": 150.0,
+  "applies_to_current_booking": true
+ },
+ "af8bcf4519801b5aa63e": {
+  "contribution_per_outcome_usd": 10.4,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "b96782d66508a55d9c89": {
+  "contribution_per_outcome_usd": 9.2,
+  "basis": "before_incentive",
+  "booking_price_usd": 135.0,
+  "applies_to_current_booking": true
+ },
+ "c441dbbaa2ad97ac23ed": {
+  "contribution_per_outcome_usd": 8.1,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "ca0efced592b7fbd564c": {
+  "contribution_per_outcome_usd": 7.55,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ },
+ "dc8e868a8bb4315e5f76": {
+  "contribution_per_outcome_usd": null,
+  "basis": "unspecified",
+  "booking_price_usd": null,
+  "applies_to_current_booking": true
+ },
+ "e324ed98cd53cbb65319": {
+  "contribution_per_outcome_usd": 12.75,
+  "basis": "before_incentive",
+  "booking_price_usd": null,
+  "applies_to_current_booking": false
+ },
+ "e50b7b8c53c9f89093a2": {
+  "contribution_per_outcome_usd": 11.6,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ },
+ "e551c06ab80078d35408": {
+  "contribution_per_outcome_usd": null,
+  "basis": "unspecified",
+  "booking_price_usd": null,
+  "applies_to_current_booking": true
+ },
+ "f0442f3f348ec610d6b0": {
+  "contribution_per_outcome_usd": 6.1,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ },
+ "fae222318636fd4fb70e": {
+  "contribution_per_outcome_usd": 5.2,
+  "basis": "before_incentive",
+  "booking_price_usd": 160.0,
+  "applies_to_current_booking": true
+ }
+}

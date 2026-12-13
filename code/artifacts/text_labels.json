@@ -1,0 +1,6740 @@
+{
+ "01255f9c1bb1b93b53f1": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "02e9772aef55561cea39": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "094fa78b09548d35b8ac": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "0b1ac9b58c789de500a7": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "0e42499a841bcc8a38fa": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0e8462c6d4a81ebd60d6": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0f24ad4beaa6cb8f3b8a": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "11d6a7aad91a37fb8233": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "11fde636e3b80fdc300c": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1200d3e97aa1f040cb96": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   71.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "12c41503ed551110952b": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "13f1223b7c5e3654fb35": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   125.0,
+   27.85
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1435269f4b30fc71d185": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-11-19",
+   "2026-12-02"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1472fabd88f3c5e5b0cb": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "14a17a373a9a40e9029d": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "14bde1de65a5578c43f7": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "caption",
+   "language"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "151ac1fe2dda22066e4f": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "15471c8faa7205b20b24": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   112.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1559561b28091b2ef8d1": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   11.45
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "165cc461cd1df8d4a2e6": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-11-04",
+   "2026-11-10"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "17244554f0a6d74ef5c7": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "182be7c936d10e3d9fe1": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-07-16",
+   "2026-07-22"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "18fa5d89b6d0e5ad1293": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "193c633402a782c2b723": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1974d26525fd0320fa3b": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The visible cover must be the general edition, with no “for Financial Services” label.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "19db933615ba74360d81": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "19df55ec2beb5a372199": {
+  "text_type": "limit_reason",
+  "kind": "other",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The shared caption is enough during temporary text placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "19dfb2513a5fea007dd3": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "19f34f13fde55f72d73c": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "55f84706fa9caa0db9f9": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "56748023642e06c2080c": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   125.0,
+   17.8
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "568811a999fd102ffb38": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "571daaffec220facf180": {
+  "text_type": "measurement_definition",
+  "kind": "final_reconciled",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5807b20c792bbcdf6c54": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5822022a9cde198e5fa9": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5966da767af8ed431002": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "59880e10a10635dced9b": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-02-05",
+   "2026-02-11"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5a5f7101f19d05d2e5eb": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5a6ee29cd919b3c2cb94": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "5a95cc146b4d39b1e4cf": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5aace6269777dd453980": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   8.25
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5af4d3ebfb45dda5c0e2": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5b09d11f2ea14f5f06f3": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "5bf0536c805bb77f8727": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-09-03",
+   "2026-09-16"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5c2ce79318c0edb3e6d8": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-01-14",
+   "2026-01-20"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5c428266cc83e58a59f0": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The output-verification slot requires the generated draft with its Highlights section visible.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5c74c5c9bfdc48bfb374": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-22",
+   "2026-04-28"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5cca24e3b87e53b81b6c": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5d36f908ef1013d57729": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "5d4f24d57405fbd8cd3f": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5de614bdad6686f457e7": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5dea691f11b7dac85d39": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5ed1fda17cac246e66e3": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-01",
+   "2026-04-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5f8f6b066afba476355c": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5fce122cfc1ff18e7760": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "60b9886fb86e5085decf": {
+  "text_type": "ab_change",
+  "kind": "needs_verification",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "61617bd260f7da52e9fc": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "61be3311a6677bcaf900": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "622b12c2d051e1ec2c78": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "62335ae1e6e3859f829a": {
+  "text_type": "measurement_definition",
+  "kind": "pending_review",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "627f0ce3a48a780e645e": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "62c78fa4edb33aab500b": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "62d27b57782cdd485528": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2025-12-10",
+   "2025-12-16"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "632174fcaeb8ce0e746c": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "64216431f2fbe8a0715c": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6423372baf83f253b3c6": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "645f097c105e2f3c613c": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "6470b16a76400cf8341a": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "64eb29367d3e124655bd": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Different slot requirements after this report becomes visible. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "65607133491f7dc2825c": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "65a4a53ec849062885fc": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   125.0,
+   28.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "65ff17a10528ab2e4c31": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "660632340a20860b60ca": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "661647ba6631113445bf": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-09-02",
+   "2026-09-08"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6617b783c15ac47232f2": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "66e507c3946a02b483e9": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "67fe039ea5ef9c5cd677": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-01-22",
+   "2026-01-28"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "694363d7ecc2da192cd1": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "69f82674c43b7b907197": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "6a16576448ffcdca300e": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6a504b4984d2c5a15cdd": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "first sentence"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "6a64d5fa418e1a7b2047": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6b03299358d04cd5643d": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   55.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6b8e735e98f464f7aaf5": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6c02f8bd21aeceb0ea5b": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   13.85
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6c5f20bb1be17fb07198": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "caption"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "6c867303a808051934e7": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "6d0db54c26b71190ef8b": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6d332d4297351ef69464": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6d81b1873a7375c34679": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   53.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6e7f548bfd4803cd4898": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "6f044a70aa03ff98a14e": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "6ff4b19fcfc4fccb2c2f": {
+  "text_type": "limit_reason",
+  "kind": "stock_cap",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   30.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "701f703b1c8586cc6ce2": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   6.75
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "71063f6d525449689fa3": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "720c59720e9497528905": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2025-12-24",
+   "2025-12-30"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "723ab370569be0cf8d07": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "72510fe9fef8e0b9e860": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "7276c46f6831a8e067ed": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "72e62fe136c11db71649": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The “Samsung presents” introduction must be visible in the served window.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "72ff5bcdc971ad9ec62f": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "732ef74bdc1978f52a68": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "73711875aae13859e403": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7395416a5d2716bded1e": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "744251ecf5368e8da191": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Preliminary art request was for a matcha comparison card, subject to pickup inventory.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "74b9fbde9c8d6fec9244": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   55.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "74fb3fcc9aa1489d64d7": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7523e58bbb85d6a0b25b": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-14",
+   "2026-05-20"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "755af2158042052c38f3": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "75b21e9e6afae6fb5c20": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "761b7545bb12596f1651": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-06-18",
+   "2026-06-24"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "76e9eaa6d49c2823c94f": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "77c7a4aef7b466e23c8b": {
+  "text_type": "ab_change",
+  "kind": "needs_verification",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "captions"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "7874c3757e2ed6fc3b88": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   30.25
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "78890e99c9c6ed3d966e": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "789008c1c8ab942dd4a4": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Require provider/model wording and Request a demo.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "78c2d0af47ded5feec9c": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "79140fc031ac0a23e29e": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "79289461aa3430a7b9e5": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-28",
+   "2026-06-03"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7940f473c6e533828599": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-28",
+   "2026-06-03"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "79621f6ac807285dd9ce": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "79e191c7d148e1c7007d": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7a706aee454360fb4041": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7a9c2fdaffb86822d852": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The “Samsung presents” introduction must be visible in the served window.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7ac3954a6e532b898cae": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7b1e5f663d88dd2ed49f": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7ba41688a6a366bd76c1": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7bb18c5e5c6ac1218052": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-08-12",
+   "2026-08-18"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7bbeeee06d886d0fabe1": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7d674b77c474687c7d70": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7d74b5483da06a92f249": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7e226585281a11364ac1": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7f4607e369a4c71338ff": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7f4b5ce4c6ce18ba8426": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7f763a215b51533d56cd": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "A silver-device front-and-back render is not approved for this reservation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "7f798e9359bdcc55b933": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8077b48dbdd95baf1695": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "808758f94bb5c272f519": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "809c6ad96377e0640c09": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   150.0,
+   9.4
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "80c0d323ffe511808e90": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The visible cover must be the general edition, with no “for Financial Services” label.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "80f4bb9a108952edce06": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "80fbe877b8b633b64db0": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Match the visible finish, not a color claimed only in copy.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8130c7795821b38673b5": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-07-22",
+   "2026-07-28"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "815507a9dfe82f9cfe3e": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "81cfb2a6eff75e186d72": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "82fe96364774eb9d4be1": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The live talent placement switches to a graphic-only flight after the next handoff.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8327a10e78ed5e7460ba": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Expand to the two-drink artwork after this revision is visible.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "83855ac75484c3948794": {
+  "text_type": "ab_change",
+  "kind": "needs_verification",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "advertised PDF edition",
+   "destination"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "838c1ac46cc09d95aa73": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "83ec8c828bc16e2da342": {
+  "text_type": "limit_reason",
+  "kind": "stock_cap",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "84892b8e56d173ac9a12": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   9.4
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "84b97f595a094da21470": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8544942031eeedf42cc6": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "8687d0ce2f259226cb90": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "868eb178425d02488fa4": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "876c410ddca21c396f68": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "881841ddfeb80b1a84b5": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "886a095e1004e0bc0a16": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   73.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "889908a158d5c8f579de": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "889d024b1bae2f5d5b39": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "88b3b4d1fc89e286bb11": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-03-04",
+   "2026-03-17"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "88baac10538759900e39": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2025-12-10",
+   "2025-12-16"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8929fe257811ded7a218": {
+  "text_type": "measurement_definition",
+  "kind": "pending_review",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "89b349ae6a9901255fec": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "89c7440e13e6b86d2208": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "8a01ff01b44d65aa7475": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8aa9aae5eacc3e08db6b": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "8b16a87d0789a0405ae9": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8b2b7c63ab6fcd24fb9e": {
+  "text_type": "limit_reason",
+  "kind": "stock_cap",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8b5151ceb41355c8fcd6": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8ba9aaae3578fa5890ac": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8bea7c8e75a9167c93bf": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "8d345baf170a9a45c244": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8dcbc263038c7bb74657": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "8e3587b576d8b0aa69b3": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   69.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8e385f13b64f751fda03": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8e51a8eaa95fd91cd012": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The “Samsung presents” introduction must be visible in the served window.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "8f605bb6098a3e14ba18": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "8f83c661aa8a9b96a89d": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "902cd1be925d0ec54b2f": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9036059e7f36d7e6b146": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "911caf2583a6e8cc11e1": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-28",
+   "2026-11-10"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "917db7a201148d480c02": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "91946b8526d2256f3603": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "91e02b9a29446f23c34e": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "929cd617c894d0204f59": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "9317a27f0a30a1c5b4f7": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Demonstration inventory is available if the actual image shows the tilted dresser and open drawers.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "93f802a8afe6af8b1bc6": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   23.0
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9422cd314a8620685b11": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9445d470a7812ae2e70a": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "94919c48197b30fa50c2": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "94b6870b4d2b23768076": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "94be420748923b819285": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   22.0,
+   6.0
+  ],
+  "dates": [
+   "January 28"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9531d2fa0c0243799600": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": "assumed a Learn More unit on the consideration page",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "958aa13e2eda844fa27f": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "959d50bb59e79a1cc7be": {
+  "text_type": "limit_reason",
+  "kind": "current_ceiling",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   8.15
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "95fc00227be2f4f2921f": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "96b37984e2f04de62d54": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "978a24c6174eb66cf994": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "the commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "97e8fe2ef500a1a9f7d1": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "the current Hyderabad inventory requires the offer explanation in Telugu body copy.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "98bb549b36a6e85d2497": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "99a6547fd2d1d18118d4": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9a52ac16f912bdeeb823": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "ad copy language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "9a5ce69b7d70923f4931": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "3ced34af118295ddb93d": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3d45d0a011d72f02bb67": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-03-11",
+   "2026-03-17"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3d53dbbe53740ea7130a": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "3d724515faed5aca41d5": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-06-18",
+   "2026-06-24"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3f113b58470475d3f39e": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3f2c4680debb6c57d860": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The visible cover must be the general edition, with no “for Financial Services” label.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3fd95a3a00492b9147dd": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3ff0249cf8c8214f7233": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-06-24",
+   "2026-07-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "408a80021e8072c6e984": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "40b307a0c731507ffcbf": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "40e487f292d5c231bc1f": {
+  "text_type": "limit_reason",
+  "kind": "current_ceiling",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "40fbacd42e301641094a": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "410fe08afa87978a8315": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "42fcc33b12aeaba2b782": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4329e4de9a27fbc2eb10": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   20.05
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "44764a7a19eb95fac24d": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "46df72c04ecce2901940": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "46fd5a63130be9d5cee1": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "4742c6b029b6bfcd7091": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "47aea9232a996572a67e": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4822278554bb94455421": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "49a029644f2d17964d61": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "4a4160b0b4caabad2179": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "4ae5ba78c983287e3bcd": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4b6a22dbcf4f8c6ec084": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-09",
+   "2026-04-15"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9bcd608b351c5a5ce08e": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9c653961c64b9e0d5150": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   150.0,
+   7.4
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9c69e0d832d30280c43e": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "9d4d9956f7cb4f910c41": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-08-12",
+   "2026-08-18"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9df35b4538606094befc": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   62.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9ef3c3f73014da13a986": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9f577b9c74073dd8ab27": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "9f9b888e06e3527d7936": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "9fb03f875b02e06f1f50": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a0155dd7e1cc9585110b": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   125.0,
+   18.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a0380affc9e308569c4b": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-11-26",
+   "2026-12-09"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a0a2f9f302b06c3f9431": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-15",
+   "2026-04-21"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a30f235316bb50df6a6c": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   135.0,
+   6.3
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a3bb2b86030ad8341a9b": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   150.0,
+   6.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a406a671620bf3d9dac4": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "a43560dfcecae497713e": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a43ddce740ce217b0092": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Start on the card showing several case colors and keep a later dark-red in-hand frame.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a4613bdd97f2221795e0": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "a4e91daf559980a11ad3": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a5950f95b10802ef5686": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a60e160f46abb1cc6484": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a687ca7c3af0d5b994c5": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a6c0c30766b319aaaa39": {
+  "text_type": "limit_reason",
+  "kind": "backup_capacity",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a78795f844de7ea5aa72": {
+  "text_type": "measurement_definition",
+  "kind": "signed_reconciliation",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "a80981636953d7db8fa6": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "abd50b7c08a0dff2530a": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "abe46300bb7144bddffb": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "attachment"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "ad6a7b25ea5783c6af79": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "ad7a45221ee0a5019e68": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "adfa429d48561e4f9d6f": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "af59082b195608f2da26": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "af8bcf4519801b5aa63e": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   10.4
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "afa14dc36ee6cb37b81d": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b0bb34be0ebd254c488e": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "b0d25fe8735dbef74b84": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-01",
+   "2026-10-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b1b6ff5facc00006b3c4": {
+  "text_type": "limit_reason",
+  "kind": "stock_cap",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   25.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b319ef6bde018ac0b11c": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b33b87f59bee9e05e078": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "b35ad348794377c21a8f": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b3f03f198e8798c977a7": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "b43ad31d271a43768c3d": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   116.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b4541e84d5d314f6fd18": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "b4c119f544d72a6dbd30": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "b5774a336b96b5fa340f": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b582ab2fdf1d08c73ea9": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b60c1a1bdb6765914d9f": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "b68968c343656da92927": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b6d802e359626d6541c9": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "caption"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "b72cf1839530c3585350": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b8025e6376d5ff4474a7": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "b8577e46c433fe30b5b9": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-07-22",
+   "2026-07-28"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b8ab96ff445cbe2afb19": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-29",
+   "2026-11-04"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b8c6367c7202f750110a": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-30",
+   "2026-05-06"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b90025711ee6e0056c11": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "b96782d66508a55d9c89": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   135.0,
+   9.2
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b967e4a2ef39ecaf0cb0": {
+  "text_type": "limit_reason",
+  "kind": "current_ceiling",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   50.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b9b7b3bf7717f4549e15": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "b9c695f4d5568ed2891b": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": "approved colorway and sizes available to ship",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "b9c9bbd93e2c2fbe9bf3": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bb0cc50eb54bb11c9192": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bb9165e1d9b171dfb2b9": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bbf9adcc2eeb5382dc9e": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   60.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bc0f4115ac63bc51cdc7": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "bc4c8a9ca57af7c370a0": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-07-09",
+   "2026-07-15"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bcd8e3e98c6804a8621c": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bd5384af2072d037786f": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The played portion must fit the slot and show the order-ahead message.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bd6db7dadee63adb0fc9": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "be27722481b68ba961cd": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "attachment type"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "be372e52a4cc37efdab1": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "be475bf6cda63706fe71": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-13",
+   "2026-05-26"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "be5e25c9f341ccc1cb60": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "bfd8e9d3ace9f5e18411": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c03202d05852e03ff17b": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-09-23",
+   "2026-09-29"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c1a5ac0d96cd23d6d6b9": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c1d237a67293e1201c17": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1b354aa3d7732415cac3": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "1b6b939fbb15ea5988e8": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1c00cef9a8347aa6f669": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "1c120d75ed7adb81bd3c": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "1c1f5c55ba17f0f81d23": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "1c52d2db9266e248ce30": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-09-10",
+   "2026-09-16"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1ca6d490cf9b40dd1102": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "1cb73ce65f517637b063": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-08-06",
+   "2026-08-12"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1d356fd129fc2fc645aa": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "1df9eacff21bf5f9688a": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-03-25",
+   "2026-03-31"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "1e576d23ae9f856a14de": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-15",
+   "2026-04-21"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2039661411abb71473b1": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "207b518ccb41594e6cb1": {
+  "text_type": "limit_reason",
+  "kind": "pricing_note",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   28.0,
+   22.0
+  ],
+  "dates": [
+   "February 22"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2081473e15b07be5617a": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "20b7a9a66cf4f1d011ac": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2182d4d1cf1cfadb04d3": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-06",
+   "2026-05-12"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "218477d490357d2fc891": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "21b69fc16abf69d7e5be": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-03-04",
+   "2026-03-10"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2333c15e7ac99e90b709": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "23c847ff385e6d6eae3f": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2458c198613360de9b44": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-11-12",
+   "2026-11-18"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "245c0e3a37b71a938c9f": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "2477fd4cae77e2bea424": {
+  "text_type": "measurement_definition",
+  "kind": "pilot_final",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "248470fa391be7c4ab10": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "24bf0e5a85a140c6d788": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "ce1073084e758ae1965d": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-01-01",
+   "2026-01-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "ceb1b35c47883c1ff454": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "cef6677fef9255006091": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-09-02",
+   "2026-09-08"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cf96b8bb411a9143c0d5": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cf9e2b0e9e8c74fda59f": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cff338bc21aec71f07de": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-02-05",
+   "2026-02-11"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d00d9a40689ad3c54245": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d0711d0b878cc6f42f73": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d1899bd33df95e3ef7d5": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Publisher clearance now requires a visible working pickup-time selector.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d1db8d19d62ca60329fb": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d1ff9ff930d1059bb05a": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d24c66a494a03cf2ed14": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d356dc95575dc16cc381": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d3700b756f120e7b9a7a": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d4828873d1477ae4e93d": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "d48ba4c878f695ae65bd": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   142.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d4b2d12e85d8f3bcb6a9": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d501a4a5be336d17c2c5": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d541ef0df6d0792a2c14": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d6006670ed47ecb28e4a": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d76f882d1e2599283dc3": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d78369e9754a6fb74c0f": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d7b6eacae2141e69091f": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d8085aa1726311b5d3ad": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d80ff8ff632edaed505f": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d8336562816d333e5f7a": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-01",
+   "2026-10-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d87de45b1beb91c87c7e": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d89c4f5bc21acb3911c1": {
+  "text_type": "ab_change",
+  "kind": "needs_verification",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "d9c76a34f78f6417b453": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "da0d8ae095edc07afb47": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "dc11b89111395dd3659c": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "dc275188b784d5efcfd6": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   19.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "dc3e78bf377aff083daa": {
+  "text_type": "ab_change",
+  "kind": "needs_verification",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "dc43b750ece2d3dd0470": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "dc8e868a8bb4315e5f76": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "dcec53ed83398ac0d4bd": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "dd02e9b3f19d88c3532e": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "ded190d5f52fae6f35f5": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "def60ae2cb4bb9002685": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "df5362d44de851f918d9": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "e04ebee3a3059ef8476c": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   151.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e0959fae95b56a3d2cd4": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "e0d26b0a1d9f075dbe90": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "e118557feedcb8b5a9a0": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-09-10",
+   "2026-09-16"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e1763d4e41be6ffb0db5": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": "For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e1ad986babf695d005e0": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "e1d44fb191b48d7d1947": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The earlier pickup brief requested a single Da Hong Pao cup.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e1eceae0a3059a3e253a": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e29467794c8d0c5b1e6f": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   150.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e324ed98cd53cbb65319": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   12.75
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e3bead29d77024872baa": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e45666e592c0cffdeb2c": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e45b0d0f55cd650168ec": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e4ddce4ad5a143e7c4d5": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e4fb4f03f1edae6ffe32": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e50b7b8c53c9f89093a2": {
+  "text_type": "limit_reason",
+  "kind": "pricing_note",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   11.6
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e551c06ab80078d35408": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e624bfb7ea68fd8cacb8": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "e6bd1a1b33eb24ed8239": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "e77d85a118c23ed578f4": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e7d55e1513b340e37376": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "ad copy language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "e8f219ad0a4ff3b21df2": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "e9746792ddb8ee2c69a2": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "eab724619416ae36586c": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   75.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "eaf2ad0895ce51d7180c": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Publisher clearance now requires a visible working pickup-time selector.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "ecdf55029b2612e8d6b8": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "ed655f953de9ca458efa": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   131.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "edd4b5446d3a3f32917b": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "ee248aa276f0d1f29995": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "ef768e82f0961bf5187f": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The played portion must fit the slot and show the order-ahead message.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "eff33eb3b3fa44b52438": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f0166246d4fcdbb62b52": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f0442f3f348ec610d6b0": {
+  "text_type": "limit_reason",
+  "kind": "pricing_note",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   6.1
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f0a965c3ca294b5752a7": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f0c89546a806e7558e98": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "ad copy language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "f0ccee5706089f32028a": {
+  "text_type": "limit_reason",
+  "kind": "stock_cap",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f0fa7f99919d7a4bd644": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f11ae91f8808058c66e3": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f24feb19e21293f1488b": {
+  "text_type": "measurement_definition",
+  "kind": "pilot_final",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f356e944dbd52a6b1529": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f42a3ffaf04705d892c7": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The initial order called for a graphic-only creative for mute autoplay.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f59477c3e4887bd4df85": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f5d7761e36174d38d881": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f61bd22064962d9cecca": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f6715997ea78505c26f2": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f79a9e4dbbe9e340fc6a": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-14",
+   "2026-05-20"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f81bb363e96f0041e69e": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-11-12",
+   "2026-11-18"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f8658257606c7724b925": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-08",
+   "2026-10-14"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f97f91f44052c5fbfe0e": {
+  "text_type": "limit_reason",
+  "kind": "other",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   28.0,
+   22.0
+  ],
+  "dates": [
+   "February 22"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f9de1266c025b23bcc6c": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "f9e0fdbf4da8a67c6991": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fa43ff84de2606c32cb1": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "fa540324beba0d18f476": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "fae222318636fd4fb70e": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   5.2
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fae32df5cd0cac3483b6": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   57.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fb11d19740612db2e91b": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fb1d8480a02fae579368": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   123.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fb44be9cd7d1188c349b": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-07-16",
+   "2026-07-22"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fc3df19339d37eb146fc": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fe0c702c52d26ed4c7da": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "fe4600e222643f2424f9": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The initial request was for the live postal booth cut.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "000a233cd2e8e26e4ccc": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-01-01",
+   "2026-01-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0141e46a9d911b8af3ab": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   135.0,
+   7.1
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "016612678a011f821423": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-08",
+   "2026-10-14"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "035398e2408d938a292a": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-06-04",
+   "2026-06-10"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0379800d6cf9c8cdf5fb": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "03b81333bbd6371eee61": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "03c26e2774d00fb1e682": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Publisher clearance now requires a visible working pickup-time selector.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "03e3adc858f0500c3c50": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0445bba9db70b896ae28": {
+  "text_type": "limit_reason",
+  "kind": "placement_approval",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "04fdb28e64e8cf08cb92": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "068a748ea805ae47f47a": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-05-20",
+   "2026-05-26"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "068cc12cf0048cfe1d10": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0713fc02c13887da3d1f": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "07cf9f571c0653df6587": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2025-12-31",
+   "2026-01-06"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0800ccbef057d82f149b": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-02-26",
+   "2026-03-04"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "083eb74cd0ad98db4acf": {
+  "text_type": "measurement_definition",
+  "kind": "funnel_denominator",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0845fb081e481d280776": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   65.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "099467b6eca1e9f86699": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The played portion must fit the slot and show the order-ahead message.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "09cb28b1e64595ee888d": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-03-04",
+   "2026-03-10"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0a4a966b185f58cedccd": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0b500de0c97f0f585d77": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   135.0,
+   5.85
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0bc489c25271dbe92aa3": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-01-15",
+   "2026-01-21"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "0d57ebbc9b621bed4881": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "0dcd94653baa99a90d35": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "0e2692f331f5e87e764b": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "4bbc1d04fd9d512d9f4a": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4bbc5cf48f1d2e5304d3": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2025-12-24",
+   "2025-12-30"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4cb47a6f9cfdd9411933": {
+  "text_type": "measurement_definition",
+  "kind": "pending_review",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4d1bbf4bbb7844b9d661": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4d4ccea414fe141c3091": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "4dbba7b9f185557bd3d8": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4dc0fe40dc12bd267ab2": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4e57488ca791c8ed7ffc": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4ef792d911c5c4d797bf": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "4f4b364a567841568644": {
+  "text_type": "limit_reason",
+  "kind": "current_ceiling",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "4fb5b490d53e836439a0": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "506a1db1b811b27847ca": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "507cb93eb205867a5c54": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "50e7c07357f36e39d1e1": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Keep its cover and in-hand photo in the supplied order.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5222e77949963d8b1e79": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "526201de9afe942052c5": {
+  "text_type": "measurement_definition",
+  "kind": "other_metric",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-01",
+   "2026-10-14"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "528c27a3a532447b0cf3": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-10-22",
+   "2026-10-28"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "5382b2661fcdb64e246c": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "539bbca31d6c57e6e52f": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "54b21bd180a1ba1d059b": {
+  "text_type": "measurement_definition",
+  "kind": "placeholder",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "54bf3f38d716904ee9b8": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "54ccb4cb714e50d9a1de": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "558077b5461e51d15aef": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The creative names the other market's parlour.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "55965aee9f94ef7c5eb0": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "55ca18c8c14875adc6d1": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "30adbc101d18ecfca563": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "31d98a85b865c36e48c8": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "ad copy language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "3323b0d819aabd329b30": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "33747d06bebc089da706": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3465c9c5696840f4b7f6": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   139.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "34dfc4a06c21efc3110c": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "3570716aef544c1092d1": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "3607c27b6fd257025e9d": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "366015e8618e1cf5e63b": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-09",
+   "2026-04-15"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "36a313a346eea8297b26": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "36a7465624500f6d6381": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "36c918ad54c6ddf5bf2c": {
+  "text_type": "measurement_definition",
+  "kind": "signed_replacing",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "376898742aab40033230": {
+  "text_type": "limit_reason",
+  "kind": "pricing_note",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   150.0,
+   10.5
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "383b871d73030b5bea80": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "38682931da77a3120af9": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "ad copy language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "39abd6ca9ecc55c91037": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "3a366f18b93ea1606b71": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   7.45
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3b3036bd886b7ebce435": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "3b45df47fa29a8de7348": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The placement partner has signed off only the English body copy for this booking.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3bc277b195c2397d3082": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "3c152eba0fc03a1ae5ab": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "cup composition",
+   "featured flavor"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "3c2818d9e936751277d0": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3c400966e4e66e293755": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "cup composition",
+   "featured flavor"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "3c5d3cda3e557c8e1355": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   107.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "3ca591ed76495342cab3": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "25788037fa4f7d9033e1": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   8.35
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "265adddf36e96c89421b": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "27bb8c2aa0adda8fae8c": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "27eec09a794058a590a6": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "287346454be6da3d3104": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   138.0
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "28ad07fba7bf419a62e0": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "296b8acbbb2106181c77": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2979b3181ac7d553b7e0": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "29ed857b328f3b895ebd": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "2ad4cf857b671dc4a7f1": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2b14fc439cc9e811f297": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "language"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "2b78f9d767fd76b0cc5d": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The next placement takes caption-only units. Use the same order-ahead offer and Install Now button.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2bb5fc2749531537df79": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2c561923c52b3e4f4266": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2c5c38824fd81760861e": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "2cf4a3ef261b5d56c75c": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "2d62e250de5c8d4c164c": {
+  "text_type": "measurement_definition",
+  "kind": "operational_dashboard",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-04-01",
+   "2026-04-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2dce3ca6d65aa63f0d14": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2e776def8b0cfe88cb32": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "2ef5e69956f072172a7e": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   23.0
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2f46ad021bfc11066e1a": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2f66b1af42f701926eb0": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "2f6bcdeddbda19a43ffe": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "301160938525d58a4383": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "30703f5d92a019d8fa4a": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "c1eabd719674574f90a7": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c1f836b4b31109b8e642": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c390479e4fdb9afe927f": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The reminder placement requires the purple Payment Links title card to be readable.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c441dbbaa2ad97ac23ed": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   8.1
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c447e22eac584357b8a1": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c4828e670527b88e0d42": {
+  "text_type": "measurement_definition",
+  "kind": "signed_reconciliation",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c489b9f854045b2275c8": {
+  "text_type": "limit_reason",
+  "kind": "provisional",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c50554a7d682a7f466d2": {
+  "text_type": "ab_change",
+  "kind": "single_element",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line"
+  ],
+  "single_element": true,
+  "source": "llm"
+ },
+ "c52e3e3588c01863f320": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c55fb157eef401b789b0": {
+  "text_type": "limit_reason",
+  "kind": "future_window",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c56169651ea3c230655c": {
+  "text_type": "measurement_definition",
+  "kind": "final_reconciled",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c57697954c54af8c4951": {
+  "text_type": "limit_reason",
+  "kind": "operational_update",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c6ca866785a1f4661b72": {
+  "text_type": "measurement_definition",
+  "kind": "outcome_definition",
+  "qualifies_as_outcome": true,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c6eb4cfdd467a4a32b63": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c6f1592291dd99e0bf4e": {
+  "text_type": "limit_reason",
+  "kind": "superseded",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c94380838e1e98a04014": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The training-story slot needs the forward-facing outdoor running footage with the training caption.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c95059fe4c2d5721a880": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "c9a255881fbef9aeb445": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "the consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "ca0efced592b7fbd564c": {
+  "text_type": "limit_reason",
+  "kind": "signed_clearance",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [
+   160.0,
+   7.55
+  ],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cb27cea244079174e6eb": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "The reminder placement requires the purple Payment Links title card to be readable.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cbe7a93315d11c719b5e": {
+  "text_type": "ab_change",
+  "kind": "multiple_elements",
+  "qualifies_as_outcome": null,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [
+   "opening line",
+   "CTA"
+  ],
+  "single_element": false,
+  "source": "llm"
+ },
+ "ccf44241ed96424f754d": {
+  "text_type": "measurement_definition",
+  "kind": "planning_attribution",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "ccf883373b104b5ef93d": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cd78e821f9beb9b515bb": {
+  "text_type": "measurement_definition",
+  "kind": "outbound_clicks",
+  "qualifies_as_outcome": false,
+  "requirement_text": null,
+  "prices_usd": [],
+  "dates": [
+   "2026-07-01",
+   "2026-07-07"
+  ],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ },
+ "cdb8b31ef96a8a27ca4c": {
+  "text_type": "limit_reason",
+  "kind": "creative_requirement",
+  "qualifies_as_outcome": null,
+  "requirement_text": "the current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+  "prices_usd": [],
+  "dates": [],
+  "varied_elements": [],
+  "single_element": null,
+  "source": "llm"
+ }
+}

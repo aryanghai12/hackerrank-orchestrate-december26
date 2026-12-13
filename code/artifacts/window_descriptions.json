@@ -1,0 +1,2858 @@
+{
+ "media/amazon/grocery-feeding-a-household-1075967455322605.mp4#0-5339": {
+  "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+  "start_ms": 0,
+  "end_ms": 5339,
+  "frames": [
+   {
+    "t_ms": 444,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Amazon grocery bags visible on the ground",
+    "setting": "outdoor, doorway of a house",
+    "on_screen_text": "amazon grocery"
+   },
+   {
+    "t_ms": 1334,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery bags visible on the ground",
+    "setting": "outdoor, doorway of a house",
+    "on_screen_text": "amazon grocery"
+   },
+   {
+    "t_ms": 2224,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery bags visible on the ground",
+    "setting": "outdoor, doorway of a house",
+    "on_screen_text": "amazon grocery"
+   },
+   {
+    "t_ms": 3114,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery app interface visible on phone screen",
+    "setting": "indoor, hand holding phone",
+    "on_screen_text": "amazon Low prices, every day. amazon grocery"
+   },
+   {
+    "t_ms": 4004,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery app interface visible on phone screen",
+    "setting": "indoor, hand holding phone",
+    "on_screen_text": "amazon Low prices, every day. amazon grocery"
+   },
+   {
+    "t_ms": 4894,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery app interface visible on phone screen",
+    "setting": "indoor, hand holding phone",
+    "on_screen_text": "amazon Low prices, every day. amazon grocery"
+   }
+  ],
+  "window_summary": "The video begins with a woman standing at a doorway with Amazon grocery bags, then transitions to a screen recording of the Amazon grocery app on a smartphone. The text 'amazon grocery' and 'Low prices, every day.' is clearly visible throughout the sequence."
+ },
+ "media/amazon/grocery-feeding-a-household-1075967455322605.mp4#4900-10500": {
+  "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+  "start_ms": 4900,
+  "end_ms": 10500,
+  "frames": [
+   {
+    "t_ms": 5366,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, kitchen or dining room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 6300,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, kitchen or dining room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 7233,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, kitchen or dining room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 8166,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, kitchen or dining room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 9100,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, kitchen or dining room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 10033,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, kitchen or dining room",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The window shows a woman talking to the camera while sitting at a table with two children in a kitchen setting. The camera view is consistently front-facing, and no on-screen text is visible."
+ },
+ "media/amazon/grocery-fiber-staples-1651592216504856.mp4#0-4838": {
+  "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+  "start_ms": 0,
+  "end_ms": 4838,
+  "frames": [
+   {
+    "t_ms": 403,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Amazon grocery bags visible on the ground",
+    "setting": "outdoor, doorway of a house",
+    "on_screen_text": "amazon grocery"
+   },
+   {
+    "t_ms": 1209,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, close-up of person's face",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2015,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, close-up of person's face",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2822,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery bag visible on phone screen",
+    "setting": "outdoor, hand holding a smartphone",
+    "on_screen_text": "amazon Low prices, every day. amazon grocery"
+   },
+   {
+    "t_ms": 3628,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery bag visible on phone screen",
+    "setting": "outdoor, hand holding a smartphone",
+    "on_screen_text": "amazon Low prices, every day. amazon grocery"
+   },
+   {
+    "t_ms": 4434,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Amazon grocery bag visible on phone screen",
+    "setting": "outdoor, hand holding a smartphone",
+    "on_screen_text": "amazon Low prices, every day. amazon grocery"
+   }
+  ],
+  "window_summary": "The video begins with a woman standing at a doorway with Amazon grocery bags, then transitions to a close-up of her face, and finally shows a screen recording of the Amazon grocery app on a smartphone. The Amazon grocery branding and caption are visible throughout the sequence."
+ },
+ "media/amazon/grocery-fiber-staples-1651592216504856.mp4#4900-10500": {
+  "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+  "start_ms": 4900,
+  "end_ms": 10500,
+  "frames": [
+   {
+    "t_ms": 5366,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "white mug visible in hand",
+    "setting": "indoor kitchen",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 6300,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "white mug visible in hand",
+    "setting": "indoor kitchen",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 7233,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "white mug visible in hand",
+    "setting": "indoor kitchen",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 8166,
+    "camera_view": "side profile",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "green smoothie in glass visible in hand",
+    "setting": "indoor kitchen",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 9100,
+    "camera_view": "side profile",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "green smoothie in glass visible in hand",
+    "setting": "indoor kitchen",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 10033,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "white mug visible in hand",
+    "setting": "indoor kitchen",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features alternating shots of a woman holding a white mug and a man holding a green smoothie, both in a kitchen setting. The camera views are primarily front-facing or side profile, and no on-screen text is visible."
+ },
+ "media/att/bring-your-phone-video-1001434886017838.mp4#0-4133": {
+  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+  "start_ms": 0,
+  "end_ms": 4133,
+  "frames": [
+   {
+    "t_ms": 344,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1033,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1722,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 2410,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 3099,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 3788,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Same phones. New plan."
+   }
+  ],
+  "window_summary": "The video window consists of a text card animation on a solid blue background, displaying the AT&T logo followed by the text 'Same phones. New plan.' No people or products are shown."
+ },
+ "media/att/bring-your-phone-video-1001434886017838.mp4#1700-5400": {
+  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+  "start_ms": 1700,
+  "end_ms": 5400,
+  "frames": [
+   {
+    "t_ms": 2008,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "studio",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 2625,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "studio",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 3241,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "studio",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 3858,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "studio",
+    "on_screen_text": "Same phones. New plan."
+   },
+   {
+    "t_ms": 4475,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "three smartphones in colorful cases held in hand",
+    "setting": "studio",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 5091,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "three smartphones in colorful cases held in hand",
+    "setting": "studio",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video begins with a text card displaying the slogan 'Same phones. New plan.' against a blue background, followed by a close-up shot of a hand holding three smartphones in different colored cases."
+ },
+ "media/att/bring-your-phone-video-1001434886017838.mp4#7200-11600": {
+  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+  "start_ms": 7200,
+  "end_ms": 11600,
+  "frames": [
+   {
+    "t_ms": 7566,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "multiple smartphones with different cases visible",
+    "setting": "indoor studio with blue background",
+    "on_screen_text": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line"
+   },
+   {
+    "t_ms": 8300,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "multiple smartphones with different cases visible",
+    "setting": "indoor studio with blue background",
+    "on_screen_text": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines"
+   },
+   {
+    "t_ms": 9033,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "multiple smartphones with different cases visible",
+    "setting": "indoor studio with blue background",
+    "on_screen_text": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply"
+   },
+   {
+    "t_ms": 9766,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "multiple smartphones with different cases visible",
+    "setting": "indoor studio with blue background",
+    "on_screen_text": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply"
+   },
+   {
+    "t_ms": 10500,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "multiple smartphones with different cases visible",
+    "setting": "indoor studio with blue background",
+    "on_screen_text": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply"
+   },
+   {
+    "t_ms": 11233,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "multiple smartphones with different cases visible",
+    "setting": "indoor studio with blue background",
+    "on_screen_text": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply"
+   }
+  ],
+  "window_summary": "The window features a close-up shot of multiple hands holding different smartphones against a blue background. Text overlays detailing AT&T unlimited plan pricing and terms are visible throughout the sequence."
+ },
+ "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4#0-5120": {
+  "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+  "start_ms": 0,
+  "end_ms": 5120,
+  "frames": [
+   {
+    "t_ms": 426,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, tabletop",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 1280,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, tabletop",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 2133,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, tabletop",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 2986,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, tabletop",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 3840,
+    "camera_view": "front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse interior visible",
+    "setting": "indoor, tabletop",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 4693,
+    "camera_view": "front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse interior visible",
+    "setting": "indoor, tabletop",
+    "on_screen_text": "Calico Critters"
+   }
+  ],
+  "window_summary": "The video features a Calico Critters dollhouse, shown first from a three-quarter front angle and then opening up to reveal the interior. The brand name 'Calico Critters' is visible as a caption at the top of the screen throughout the window."
+ },
+ "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4#0-5105": {
+  "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+  "start_ms": 0,
+  "end_ms": 5105,
+  "frames": [
+   {
+    "t_ms": 425,
+    "camera_view": "front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse and animal figures visible",
+    "setting": "outdoor, grassy area with trees",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 1276,
+    "camera_view": "front",
+    "subject_orientation": "no person",
+    "product_visibility": "Calico Critters dollhouse and animal figures visible",
+    "setting": "outdoor, grassy area with trees",
+    "on_screen_text": "Calico Critters"
+   },
+   {
+    "t_ms": 2127,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2977,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3828,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, room",
+    "on_screen_text": "Actual product may differ in design and specifications"
+   },
+   {
+    "t_ms": 4679,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Calico Critters dollhouse visible",
+    "setting": "indoor, room",
+    "on_screen_text": "Actual product may differ in design and specifications"
+   }
+  ],
+  "window_summary": "The video shows a Calico Critters dollhouse, first in an outdoor setting with figures, then being played with by children indoors. A small caption regarding product specifications is visible in the later frames."
+ },
+ "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4#0-5533": {
+  "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+  "start_ms": 0,
+  "end_ms": 5533,
+  "frames": [
+   {
+    "t_ms": 461,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Bose headphones and earbuds cases visible",
+    "setting": "studio background",
+    "on_screen_text": "COASTAL LIMITED-EDITION COLLECTION"
+   },
+   {
+    "t_ms": 1383,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Bose headphones and earbuds cases visible",
+    "setting": "studio background",
+    "on_screen_text": "COASTAL LIMITED-EDITION COLLECTION"
+   },
+   {
+    "t_ms": 2305,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "light blue headphones worn on head",
+    "setting": "studio background",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3227,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "light blue headphones worn on head",
+    "setting": "studio background",
+    "on_screen_text": "Soak up epic sound"
+   },
+   {
+    "t_ms": 4149,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "light blue headphones worn on head",
+    "setting": "studio background",
+    "on_screen_text": "Soak up epic sound"
+   },
+   {
+    "t_ms": 5071,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "light blue headphones worn on head",
+    "setting": "studio background",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video begins with a product shot of the Coastal collection headphones and cases, then transitions to a model wearing the headphones while dancing. On-screen text appears in both the product shots and the model shots."
+ },
+ "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4#0-7860": {
+  "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+  "start_ms": 0,
+  "end_ms": 7860,
+  "frames": [
+   {
+    "t_ms": 655,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service"
+   },
+   {
+    "t_ms": 1965,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 3275,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 4585,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 5895,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 7205,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The window features a front-facing view of a postal service counter where a person holds a sign with the text 'Send a free gift secretly'. A caption is visible throughout the sequence."
+ },
+ "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4#0-4700": {
+  "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+  "start_ms": 0,
+  "end_ms": 4700,
+  "frames": [
+   {
+    "t_ms": 391,
+    "camera_view": "front",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service booth",
+    "on_screen_text": "Secret Santa Postal Service"
+   },
+   {
+    "t_ms": 1175,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service booth",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 1958,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service booth",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 2741,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service booth",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 3525,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service booth",
+    "on_screen_text": "Send a free gift secretly"
+   },
+   {
+    "t_ms": 4308,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service booth",
+    "on_screen_text": "Send a free gift secretly"
+   }
+  ],
+  "window_summary": "The video shows a man in a postal service booth holding a sign that says 'Send a free gift secretly'. The camera view is consistently front-facing throughout the window."
+ },
+ "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4#0-6059": {
+  "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+  "start_ms": 0,
+  "end_ms": 6059,
+  "frames": [
+   {
+    "t_ms": 504,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service"
+   },
+   {
+    "t_ms": 1514,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service Send a free gift secretly"
+   },
+   {
+    "t_ms": 2524,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service Send a free gift secretly"
+   },
+   {
+    "t_ms": 3534,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service Send a free gift secretly"
+   },
+   {
+    "t_ms": 4544,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service Send a free gift secretly"
+   },
+   {
+    "t_ms": 5554,
+    "camera_view": "front",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, postal service counter",
+    "on_screen_text": "Cadbury Secret Santa Postal Service"
+   }
+  ],
+  "window_summary": "The video features a man behind a 'Cadbury Secret Santa Postal Service' counter holding a sign that says 'Send a free gift secretly'. The camera view is consistently a front-facing shot of the counter."
+ },
+ "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4#0-4240": {
+  "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+  "start_ms": 0,
+  "end_ms": 4240,
+  "frames": [
+   {
+    "t_ms": 353,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+   },
+   {
+    "t_ms": 1060,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+   },
+   {
+    "t_ms": 1766,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+   },
+   {
+    "t_ms": 2473,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+   },
+   {
+    "t_ms": 3180,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+   },
+   {
+    "t_ms": 3886,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+   }
+  ],
+  "window_summary": "The window consists entirely of a static text card promoting the Cadbury Secret Santa campaign, with no product or person visible."
+ },
+ "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4#0-10005": {
+  "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+  "start_ms": 0,
+  "end_ms": 10005,
+  "frames": [
+   {
+    "t_ms": 833,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa"
+   },
+   {
+    "t_ms": 2501,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa"
+   },
+   {
+    "t_ms": 4168,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa"
+   },
+   {
+    "t_ms": 5836,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa"
+   },
+   {
+    "t_ms": 7503,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa"
+   },
+   {
+    "t_ms": 9171,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "graphic background",
+    "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa"
+   }
+  ],
+  "window_summary": "The video is a static graphic advertisement featuring a purple background with animated text and a cartoon Santa Claus character appearing to shush the viewer. The dominant view is a text card throughout the entire window."
+ },
+ "media/cursor/demo-first-review-1533986461599660.mp4#0-3000": {
+  "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+  "start_ms": 0,
+  "end_ms": 3000,
+  "frames": [
+   {
+    "t_ms": 250,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "black laptop visible on desk",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 750,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "black laptop visible on desk",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1250,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "black laptop visible on desk",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1750,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "black laptop visible on desk",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2250,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "black laptop visible on desk",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2750,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "black laptop visible on desk",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video shows a man sitting at a desk in an office setting, facing the camera and talking while a black laptop is visible in the foreground. The camera view remains a consistent front-facing shot throughout the window, and no on-screen text is visible."
+ },
+ "media/cursor/demo-first-review-1533986461599660.mp4#0-10260": {
+  "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+  "start_ms": 0,
+  "end_ms": 10260,
+  "frames": [
+   {
+    "t_ms": 855,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "laptop visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2565,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "laptop visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4275,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 5985,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 7695,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 9405,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features a man speaking directly to the camera in an indoor office setting. The laptop is visible in the initial frames, but the camera zooms in to a close-up of the man for the remainder of the window."
+ },
+ "media/cursor/review-agent-work-faster-1594766782215046.mp4#0-2900": {
+  "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+  "start_ms": 0,
+  "end_ms": 2900,
+  "frames": [
+   {
+    "t_ms": 241,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office or home",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 725,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office or home",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1208,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office or home",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1691,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office or home",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2175,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office or home",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2658,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office or home",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video shows a man in a green sweater sitting at a table in an indoor setting, viewed from a three-quarter front angle. No product or on-screen text is visible in this window."
+ },
+ "media/cursor/review-agent-work-faster-1594766782215046.mp4#0-7132": {
+  "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+  "start_ms": 0,
+  "end_ms": 7132,
+  "frames": [
+   {
+    "t_ms": 594,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1783,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2971,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4160,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 5349,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 6537,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video shows a person talking in an indoor office setting, transitioning from a three-quarter profile view to a direct front-facing view. No product or on-screen text is visible in this window."
+ },
+ "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4#0-5367": {
+  "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+  "start_ms": 0,
+  "end_ms": 5367,
+  "frames": [
+   {
+    "t_ms": 447,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "dark, blurry edge of a phone case visible",
+    "setting": "studio background",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1341,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "maroon phone case edge with texture effect visible",
+    "setting": "studio background",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2236,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "maroon phone case with logo visible",
+    "setting": "studio background",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3130,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "full maroon phone case visible",
+    "setting": "studio background",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4025,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "full maroon phone case visible",
+    "setting": "studio background",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4919,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "full maroon phone case visible",
+    "setting": "studio background",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video shows a close-up, studio-style product reveal of a maroon phone case, with the product becoming fully visible as the animation progresses. No text or people are present."
+ },
+ "media/github/automate-release-notes-1123269653856922.mp4#0-3090": {
+  "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+  "start_ms": 0,
+  "end_ms": 3090,
+  "frames": [
+   {
+    "t_ms": 257,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive"
+   },
+   {
+    "t_ms": 772,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat."
+   },
+   {
+    "t_ms": 1287,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat."
+   },
+   {
+    "t_ms": 1802,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation"
+   },
+   {
+    "t_ms": 2317,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation"
+   },
+   {
+    "t_ms": 2832,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat."
+   }
+  ],
+  "window_summary": "The video is a screen recording demonstrating the GitHub Copilot App interface, specifically focusing on setting up automations. Text captions are clearly visible throughout the window."
+ },
+ "media/github/automate-release-notes-1123269653856922.mp4#2700-6200": {
+  "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+  "start_ms": 2700,
+  "end_ms": 6200,
+  "frames": [
+   {
+    "t_ms": 2991,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat."
+   },
+   {
+    "t_ms": 3575,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation Name Changelog Draft Trigger Weekly Time of day 10:00 AM Day of week Friday Run in the cloud Prompt"
+   },
+   {
+    "t_ms": 4158,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation Name Changelog Draft Trigger Weekly Time of day 10:00 AM Day of week Friday Run in the cloud Prompt Summarize"
+   },
+   {
+    "t_ms": 4741,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation Name Changelog Draft Trigger Weekly Time of day 10:00 AM Day of week Friday Run in the cloud Prompt Summarize key merged PRs this week into a release-note draft"
+   },
+   {
+    "t_ms": 5325,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation Name Changelog Draft Trigger Weekly Time of day 10:00 AM Day of week Friday Run in the cloud Prompt Summarize key merged PRs this week into a release-note draft"
+   },
+   {
+    "t_ms": 5908,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. New automation Name Changelog Draft Trigger Weekly Time of day 10:00 AM Day of week Friday Run in the cloud Prompt Summarize key merged PRs this week into a release-note draft Create"
+   }
+  ],
+  "window_summary": "The video shows a screen recording of the GitHub Copilot app interface, demonstrating the creation of a new automation. The text 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat' is visible throughout the sequence."
+ },
+ "media/github/automate-release-notes-1123269653856922.mp4#8700-11600": {
+  "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+  "start_ms": 8700,
+  "end_ms": 11600,
+  "frames": [
+   {
+    "t_ms": 8941,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. Automations / Changelog draft"
+   },
+   {
+    "t_ms": 9425,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. Automations / Changelog draft"
+   },
+   {
+    "t_ms": 9908,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. Automations / Changelog draft"
+   },
+   {
+    "t_ms": 10391,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. Release notes draft - August 17-21, 2026"
+   },
+   {
+    "t_ms": 10875,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. Release notes draft - August 17-21, 2026"
+   },
+   {
+    "t_ms": 11358,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot App interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP Put repetitive work on auto-repeat. Release notes draft - August 17-21, 2026"
+   }
+  ],
+  "window_summary": "The video shows a screen recording of the GitHub Copilot App interface, demonstrating the automation of release notes. The camera view is consistently a screen recording throughout the window."
+ },
+ "media/github/one-patch-every-repo-1029248403561261.mp4#0-4160": {
+  "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+  "start_ms": 0,
+  "end_ms": 4160,
+  "frames": [
+   {
+    "t_ms": 346,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP A single change, scaled"
+   },
+   {
+    "t_ms": 1040,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP A single change, scaled across the stack."
+   },
+   {
+    "t_ms": 1733,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP A single change, scaled across the stack. Select repositories"
+   },
+   {
+    "t_ms": 2426,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP A single change, scaled across the stack. Chat"
+   },
+   {
+    "t_ms": 3120,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP A single change, scaled across the stack. Chat github/release-dashboard"
+   },
+   {
+    "t_ms": 3813,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "GitHub Copilot interface visible",
+    "setting": "digital interface",
+    "on_screen_text": "GITHUB COPILOT APP A single change, scaled across the stack. 2 repositories Chat github/release-api"
+   }
+  ],
+  "window_summary": "The video is a screen recording demonstrating the GitHub Copilot interface, showing a user selecting multiple repositories to apply a change. Text captions are visible throughout the clip."
+ },
+ "media/hersheys/creme-bars-15s-1419606686685883.mp4#0-3100": {
+  "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+  "start_ms": 0,
+  "end_ms": 3100,
+  "frames": [
+   {
+    "t_ms": 258,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible in hand",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 775,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible in hand",
+    "setting": "indoor, subway train",
+    "on_screen_text": "HERSHEY'S"
+   },
+   {
+    "t_ms": 1291,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible, being bitten",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1808,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible, being bitten",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2325,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible, being bitten",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2841,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible in hand",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features a woman on a subway train holding and eating a Hershey's chocolate bar. The camera alternates between a three-quarter front view of the subject and a close-up of the product being eaten."
+ },
+ "media/hersheys/creme-bars-15s-1419606686685883.mp4#0-6006": {
+  "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+  "start_ms": 0,
+  "end_ms": 6006,
+  "frames": [
+   {
+    "t_ms": 500,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar visible in hand",
+    "setting": "indoor, subway train",
+    "on_screen_text": "HERSHEY'S"
+   },
+   {
+    "t_ms": 1501,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar being bitten",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2502,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Hershey's chocolate bar being bitten",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3503,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4504,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 5505,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, subway train",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features a woman on a subway train eating a Hershey's chocolate bar, with the product clearly visible in the first few frames. The camera view is primarily a three-quarter front shot of the subject, and no captions are visible."
+ },
+ "media/hersheys/creme-bars-6s-1071196952278470.mp4#0-3100": {
+  "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+  "start_ms": 0,
+  "end_ms": 3100,
+  "frames": [
+   {
+    "t_ms": 258,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Salted Caramel Creme bar held in hand",
+    "setting": "indoor, blurred background",
+    "on_screen_text": "HERSHEY'S Salted Caramel Creme"
+   },
+   {
+    "t_ms": 775,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Salted Caramel Creme bar held in hand",
+    "setting": "indoor, blurred background",
+    "on_screen_text": "HERSHEY'S Salted Caramel Creme"
+   },
+   {
+    "t_ms": 1291,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Salted Caramel Creme bar held in hand",
+    "setting": "indoor, blurred background",
+    "on_screen_text": "HERSHEY'S Salted Caramel Creme"
+   },
+   {
+    "t_ms": 1808,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Affogato bar held in hand",
+    "setting": "indoor, blurred background",
+    "on_screen_text": "HERSHEY'S Affogato"
+   },
+   {
+    "t_ms": 2325,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Affogato bar held in hand",
+    "setting": "indoor, blurred background",
+    "on_screen_text": "HERSHEY'S Affogato"
+   },
+   {
+    "t_ms": 2841,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, subway car",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features close-up shots of two different Hershey's chocolate bar flavors being held, followed by a shot of three women dancing in a subway car. No captions are visible."
+ },
+ "media/hersheys/creme-bars-6s-1071196952278470.mp4#0-4213": {
+  "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+  "start_ms": 0,
+  "end_ms": 4213,
+  "frames": [
+   {
+    "t_ms": 351,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Salted Caramel Creme bar held in hand",
+    "setting": "indoor, likely a subway or train car",
+    "on_screen_text": "HERSHEY'S Salted Caramel Creme"
+   },
+   {
+    "t_ms": 1053,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Salted Caramel Creme bar held in hand",
+    "setting": "indoor, likely a subway or train car",
+    "on_screen_text": "HERSHEY'S Salted Caramel Creme"
+   },
+   {
+    "t_ms": 1755,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Affogato bar held in hand",
+    "setting": "indoor, likely a subway or train car",
+    "on_screen_text": "HERSHEY'S Affogato"
+   },
+   {
+    "t_ms": 2457,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Hershey's Affogato bar held in hand",
+    "setting": "indoor, likely a subway or train car",
+    "on_screen_text": "HERSHEY'S Affogato"
+   },
+   {
+    "t_ms": 3159,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, subway or train car",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3861,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, subway or train car",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video begins with close-up shots of different Hershey's chocolate bars being held, followed by a transition to a group of people dancing inside a subway car. No captions are visible."
+ },
+ "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4#0-4367": {
+  "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+  "start_ms": 0,
+  "end_ms": 4367,
+  "frames": [
+   {
+    "t_ms": 363,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, airport terminal",
+    "on_screen_text": "Being a long"
+   },
+   {
+    "t_ms": 1091,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, airport terminal",
+    "on_screen_text": "distance sister is"
+   },
+   {
+    "t_ms": 1819,
+    "camera_view": "front",
+    "subject_orientation": "facing camera, hugging another person",
+    "product_visibility": "not visible",
+    "setting": "indoor, airport terminal",
+    "on_screen_text": "not for the weak"
+   },
+   {
+    "t_ms": 2547,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "indoor, inside a car at night",
+    "on_screen_text": "actually be illegal"
+   },
+   {
+    "t_ms": 3275,
+    "camera_view": "overhead",
+    "subject_orientation": "facing down, walking",
+    "product_visibility": "not visible",
+    "setting": "outdoor, parking structure at night",
+    "on_screen_text": "actually be illegal"
+   },
+   {
+    "t_ms": 4003,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "outdoor, parking structure at night",
+    "on_screen_text": "ask her to do"
+   }
+  ],
+  "window_summary": "The video shows a montage of two sisters reuniting at an airport and walking to a car at night. The camera views vary between front-facing shots of the people and overhead/POV shots, with captions visible throughout."
+ },
+ "media/jbl/soundgear-sisters-training-1022795287549995.mp4#0-10200": {
+  "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+  "start_ms": 0,
+  "end_ms": 10200,
+  "frames": [
+   {
+    "t_ms": 850,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "blue open-ear clip visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 2550,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "blue open-ear clip visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 4250,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "blue open-ear clip visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 5950,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, bedroom",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 7650,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, bedroom",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 9350,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, bedroom",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video transitions from an outdoor scene where a runner wears the product to an indoor scene in a bedroom where the product is not visible. On-screen text appears during the outdoor segment."
+ },
+ "media/jbl/soundgear-sisters-training-1022795287549995.mp4#400-4400": {
+  "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+  "start_ms": 400,
+  "end_ms": 4400,
+  "frames": [
+   {
+    "t_ms": 733,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "dark open-ear earbud visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 1400,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "dark open-ear earbud visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 2066,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "dark open-ear earbud visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 2733,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "dark open-ear earbud visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 3400,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "dark open-ear earbud visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   },
+   {
+    "t_ms": 4066,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "dark open-ear earbud visible on left ear",
+    "setting": "outdoor, residential street",
+    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+   }
+  ],
+  "window_summary": "The video features a woman walking outdoors while talking to the camera, with a three-quarter front view. A caption about training for a 5K is visible throughout the window."
+ },
+ "media/jbl/soundgear-sisters-training-1022795287549995.mp4#31700-35800": {
+  "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+  "start_ms": 31700,
+  "end_ms": 35800,
+  "frames": [
+   {
+    "t_ms": 32041,
+    "camera_view": "other",
+    "subject_orientation": "running away from camera, back visible",
+    "product_visibility": "not visible",
+    "setting": "outdoor, city street",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 32725,
+    "camera_view": "other",
+    "subject_orientation": "facing right in profile",
+    "product_visibility": "not visible",
+    "setting": "outdoor, city street",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 33408,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "blue open-ear clip visible on left ear",
+    "setting": "outdoor, city street",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 34091,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "blue open-ear clip visible on left ear",
+    "setting": "outdoor, city street",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 34775,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "blue open-ear clip visible on left ear",
+    "setting": "outdoor, city street",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 35458,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "outdoor, city street",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video shows a group of people running outdoors, transitioning to a close-up of a woman wearing blue open-ear headphones. No on-screen text is visible."
+ },
+ "media/lovable/tools-that-fit-15s-2671352843267916.mp4#0-5200": {
+  "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+  "start_ms": 0,
+  "end_ms": 5200,
+  "frames": [
+   {
+    "t_ms": 433,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Damson & Rye crew 10 Maya Anyone take my Thu close? Sam Running 10 late Priya Off Fri-Mon?"
+   },
+   {
+    "t_ms": 1300,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Ask Lovable..."
+   },
+   {
+    "t_ms": 2166,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared"
+   },
+   {
+    "t_ms": 3033,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule wi"
+   },
+   {
+    "t_ms": 3900,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and"
+   },
+   {
+    "t_ms": 4766,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and leave"
+   }
+  ],
+  "window_summary": "The video is a screen recording of a chat interface where a user is typing a prompt to create a shared shift schedule. The dominant view is a screen recording, and text is visible throughout the entire window."
+ },
+ "media/lovable/tools-that-fit-15s-2671352843267916.mp4#0-5733": {
+  "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+  "start_ms": 0,
+  "end_ms": 5733,
+  "frames": [
+   {
+    "t_ms": 477,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Damson & Rye crew 10 Maya Anyone take my Thu close? Sam Running 10 late Priya Off Fri-Mon?"
+   },
+   {
+    "t_ms": 1433,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? c"
+   },
+   {
+    "t_ms": 2388,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift"
+   },
+   {
+    "t_ms": 3344,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with atte"
+   },
+   {
+    "t_ms": 4299,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and leave"
+   },
+   {
+    "t_ms": 5255,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and leave"
+   }
+  ],
+  "window_summary": "The video is a screen recording showing a chat interface being replaced by an AI prompt to create a shared shift schedule. The dominant view is a screen recording, and text is visible throughout the entire window."
+ },
+ "media/lovable/tools-that-fit-15s-2671352843267916.mp4#6300-11500": {
+  "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+  "start_ms": 6300,
+  "end_ms": 11500,
+  "frames": [
+   {
+    "t_ms": 6733,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Damson & Rye Shifts This week Thu, Nov 12 to Sun, Nov 15 Crew Maya Chen Shift lead Leo Ramos Barista Sam Whitfield Barista Priya Nair Front of house Today 1 of 2 in Priya Nair 6a-1p Sam Whitfield 9a-3p Check in Time off 1 request Priya Nair Fri, Nov 13 to Mon, Nov 16 - 4 days Decline Approve"
+   },
+   {
+    "t_ms": 7600,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Damson & Rye Shifts This week Thu, Nov 12 to Sun, Nov 15 Crew Maya Chen Shift lead Leo Ramos Barista Sam Whitfield Barista Priya Nair Front of house Today 1 of 2 in Priya Nair 6a-1p Sam Whitfield 9a-3p Check in Time off 1 request Priya Nair Fri, Nov 13 to Mon, Nov 16 - 4 days Decline Approve"
+   },
+   {
+    "t_ms": 8466,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Damson & Rye Shifts This week Thu, Nov 12 to Sun, Nov 15 Crew Maya Chen Shift lead Leo Ramos Barista Sam Whitfield Barista Priya Nair Front of house Today 2 of 2 in Priya Nair 6a-1p Sam Whitfield 9a-3p Time off 1 request Priya Nair Fri, Nov 13 to Mon, Nov 16 - 4 days Decline Approve"
+   },
+   {
+    "t_ms": 9333,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Damson & Rye Shifts This week Thu, Nov 12 to Sun, Nov 15 Crew Maya Chen Shift lead Leo Ramos Barista Sam Whitfield Barista Priya Nair Front of house Today 2 of 2 in Priya Nair 6a-1p Sam Whitfield 9a-3p Time off All caught up"
+   },
+   {
+    "t_ms": 10200,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "One schedule the whole team can see Damson & Rye Shifts This week Thu, Nov 12 to Sun, Nov 15 Crew Maya Chen Shift lead Leo Ramos Barista Sam Whitfield Barista Priya Nair Front of house Today 2 of 2 in Priya Nair 6a-1p Sam Whitfield 9a-3p Time off All caught up"
+   },
+   {
+    "t_ms": 11066,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "One schedule the whole team can see Damson & Rye Shifts This week Thu, Nov 12 to Sun, Nov 15 Crew Maya Chen Shift lead Leo Ramos Barista Sam Whitfield Barista Priya Nair Front of house Today 2 of 2 in Priya Nair 6a-1p Sam Whitfield 9a-3p Time off All caught up"
+   }
+  ],
+  "window_summary": "The window shows a screen recording of a digital scheduling application called Damson & Rye. Text captions appear at the top of the screen in the final frames."
+ },
+ "media/lovable/tools-that-fit-35s-1553684446562893.mp4#0-8667": {
+  "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+  "start_ms": 0,
+  "end_ms": 8667,
+  "frames": [
+   {
+    "t_ms": 722,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, office or home",
+    "on_screen_text": "if you run a salon"
+   },
+   {
+    "t_ms": 2166,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, office or home",
+    "on_screen_text": "are trying to"
+   },
+   {
+    "t_ms": 3611,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, office or home",
+    "on_screen_text": "after you've closed."
+   },
+   {
+    "t_ms": 5055,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, office or home",
+    "on_screen_text": "And by morning"
+   },
+   {
+    "t_ms": 6500,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, office or home",
+    "on_screen_text": "somewhere else."
+   },
+   {
+    "t_ms": 7944,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "software interface visible",
+    "setting": "screen recording",
+    "on_screen_text": "So I built this on Lovable."
+   }
+  ],
+  "window_summary": "The video features a person speaking directly to the camera in an indoor setting, with captions appearing on screen throughout. The window concludes with a screen recording of a software interface."
+ },
+ "media/red-bull/festive-plans-1-1141689365129194.mp4#0-4260": {
+  "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+  "start_ms": 0,
+  "end_ms": 4260,
+  "frames": [
+   {
+    "t_ms": 355,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can visible in hand",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1065,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can visible in hand",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1775,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can visible in hand",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2485,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can visible in hand",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3195,
+    "camera_view": "three-quarter rear",
+    "subject_orientation": "facing away from camera",
+    "product_visibility": "Red Bull can visible in hand",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3905,
+    "camera_view": "three-quarter rear",
+    "subject_orientation": "facing away from camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, party setting",
+    "on_screen_text": "Red Bull giv"
+   }
+  ],
+  "window_summary": "The video features animated characters dancing in a festive setting, with a Red Bull can prominently displayed in their hands. The camera view shifts from a front-facing perspective to a rear-facing one, and a partial caption appears at the end."
+ },
+ "media/red-bull/festive-plans-2-4732549503647523.mp4#0-4260": {
+  "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+  "start_ms": 0,
+  "end_ms": 4260,
+  "frames": [
+   {
+    "t_ms": 355,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can held by person",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1065,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can held by person",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 1775,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can held by person",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 2485,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Red Bull can held by person",
+    "setting": "indoor, party setting",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3195,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Red Bull can held by reindeer",
+    "setting": "indoor, party setting",
+    "on_screen_text": "Red Bull"
+   },
+   {
+    "t_ms": 3905,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Red Bull can held by reindeer",
+    "setting": "indoor, party setting",
+    "on_screen_text": "Red Bull gives"
+   }
+  ],
+  "window_summary": "The video features an animated scene of people and reindeer dancing at a party, with a Red Bull can prominently displayed. The camera view shifts from a wide front shot of the group to a close-up of the product with text appearing at the end."
+ },
+ "media/samsung/fold8-keep-group-chats-1127073049896464.mp4#0-4963": {
+  "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+  "start_ms": 0,
+  "end_ms": 4963,
+  "frames": [
+   {
+    "t_ms": 413,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": "SAMSUNG presents"
+   },
+   {
+    "t_ms": 1240,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": "SAMSUNG presents"
+   },
+   {
+    "t_ms": 2067,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": "switchers"
+   },
+   {
+    "t_ms": 2895,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing left in profile",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": "switchers"
+   },
+   {
+    "t_ms": 3722,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4549,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features a conversation between people in a living room setting, with the camera alternating between a woman facing the camera and a man in profile. On-screen text appears early in the window, displaying 'SAMSUNG presents' and 'switchers'."
+ },
+ "media/samsung/fold8-quick-share-2640137879781161.mp4#0-5200": {
+  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+  "start_ms": 0,
+  "end_ms": 5200,
+  "frames": [
+   {
+    "t_ms": 433,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "smartphone visible in hand",
+    "setting": "indoor living room",
+    "on_screen_text": "SAMSUNG presents"
+   },
+   {
+    "t_ms": 1300,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "smartphone visible in hand",
+    "setting": "indoor living room",
+    "on_screen_text": "switchers"
+   },
+   {
+    "t_ms": 2166,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "smartphone visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3033,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3900,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4766,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "smartphone visible in hand",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features a front-facing view of people in a living room setting, with Samsung branding and the word 'switchers' appearing as on-screen text. The camera alternates between shots of the individuals and a close-up of a smartphone."
+ },
+ "media/samsung/fold8-quick-share-2640137879781161.mp4#0-7799": {
+  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+  "start_ms": 0,
+  "end_ms": 7799,
+  "frames": [
+   {
+    "t_ms": 649,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Samsung Galaxy Z Fold phone visible in hand",
+    "setting": "indoor living room",
+    "on_screen_text": "SAMSUNG presents"
+   },
+   {
+    "t_ms": 1949,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right",
+    "product_visibility": "not visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 3249,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 4549,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "Samsung Galaxy Z Fold phone visible in hand",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 5849,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   },
+   {
+    "t_ms": 7149,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing right",
+    "product_visibility": "not visible",
+    "setting": "indoor living room",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The video features a conversation between people in a living room setting, with a Samsung Galaxy Z Fold phone briefly visible in the first and fourth frames. The camera view is consistently three-quarter front, and the Samsung logo caption appears at the start."
+ },
+ "media/samsung/fold8-quick-share-2640137879781161.mp4#7800-12000": {
+  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+  "start_ms": 7800,
+  "end_ms": 12000,
+  "frames": [
+   {
+    "t_ms": 8150,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Samsung Galaxy Z Fold series phone visible in folded state",
+    "setting": "indoor, living room",
+    "on_screen_text": "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+   },
+   {
+    "t_ms": 8850,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Samsung Galaxy Z Fold series phone visible in folded state",
+    "setting": "indoor, living room",
+    "on_screen_text": "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+   },
+   {
+    "t_ms": 9550,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Samsung Galaxy Z Fold series phone visible in unfolded state",
+    "setting": "indoor, living room",
+    "on_screen_text": "Quick Share"
+   },
+   {
+    "t_ms": 10250,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Samsung Galaxy Z Fold series phone visible in unfolded state",
+    "setting": "indoor, living room",
+    "on_screen_text": "Quick Share"
+   },
+   {
+    "t_ms": 10950,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "Samsung Galaxy Z Fold series phone visible in unfolded state",
+    "setting": "indoor, living room",
+    "on_screen_text": "Quick Share"
+   },
+   {
+    "t_ms": 11650,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "not visible",
+    "setting": "indoor, living room",
+    "on_screen_text": ""
+   }
+  ],
+  "window_summary": "The window primarily features close-up shots of a Samsung Galaxy Z Fold phone being used to demonstrate the Quick Share feature, transitioning to a person facing the camera at the end. Small legal disclaimer text is visible at the bottom of the screen in the first few frames."
+ },
+ "media/starbucks/payment-and-rewards-1154833236943632.mp4#0-6400": {
+  "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+  "start_ms": 0,
+  "end_ms": 6400,
+  "frames": [
+   {
+    "t_ms": 533,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Starbucks drinks visible in app interface",
+    "setting": "indoor, digital interface",
+    "on_screen_text": "STARBUCKS REWARDS [HAPPY MUSIC] Order in the app Review order (2) Circle C Ecarpment 1.5 mi In store 5-8 mins or reschedule Iced Gingerbread Chai Latte Grande 16 fl oz 310 calories 200* item $5.45 Iced Caffé Latte Grande 16 fl oz 350 calories 200* item $5.25"
+   },
+   {
+    "t_ms": 1600,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Starbucks drinks visible in app interface",
+    "setting": "indoor, digital interface",
+    "on_screen_text": "STARBUCKS REWARDS [HAPPY MUSIC] Order in the app & pay your way Review order (2) Circle C Ecarpment 1.5 mi In store 5-8 mins or reschedule Iced Gingerbread Chai Latte Grande 16 fl oz 310 calories 200* item $5.45 Iced Caffé Latte Grande 16 fl oz 350 calories 200* item $5.25"
+   },
+   {
+    "t_ms": 2666,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "Starbucks drinks visible in app interface",
+    "setting": "indoor, digital interface",
+    "on_screen_text": "STARBUCKS REWARDS [HAPPY MUSIC] Order in the app & pay your way Review order (2) Circle C Ecarpment 1.5 mi In store 5-8 mins or reschedule Iced Gingerbread Chai Latte Grande 16 fl oz 310 calories 200* item $5.45 Iced Caffé Latte Grande 16 fl oz 350 calories 200* item $5.25"
+   },
+   {
+    "t_ms": 3733,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "three Starbucks holiday drinks visible",
+    "setting": "indoor, studio",
+    "on_screen_text": "STARBUCKS REWARDS [HAPPY MUSIC] Pay with cash,"
+   },
+   {
+    "t_ms": 4800,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "three Starbucks holiday drinks visible",
+    "setting": "indoor, studio",
+    "on_screen_text": "STARBUCKS REWARDS [HAPPY MUSIC] Pay with cash, card or the app"
+   },
+   {
+    "t_ms": 5866,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "three Starbucks holiday drinks visible",
+    "setting": "indoor, studio",
+    "on_screen_text": "STARBUCKS REWARDS [HAPPY MUSIC] Pay with cash, card or the app"
+   }
+  ],
+  "window_summary": "The video transitions from a screen recording of the Starbucks app to a close-up shot of three holiday-themed Starbucks drinks. On-screen text captions are visible throughout the entire window."
+ },
+ "media/starbucks/scheduled-pickup-1094349916323568.mp4#0-3900": {
+  "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+  "start_ms": 0,
+  "end_ms": 3900,
+  "frames": [
+   {
+    "t_ms": 325,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Starbucks iced drink in clear plastic cup visible",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break?"
+   },
+   {
+    "t_ms": 975,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Starbucks iced drink in clear plastic cup visible",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 1625,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Starbucks iced drink in clear plastic cup visible",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 2275,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor, street or parking lot",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 2925,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor, street or parking lot",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 3575,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor, street or parking lot",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   }
+  ],
+  "window_summary": "The video uses close-up shots to show a Starbucks drink being offered and then transitions to a hand holding a phone to promote the app. Text captions are visible throughout the entire sequence."
+ },
+ "media/starbucks/scheduled-pickup-1094349916323568.mp4#0-4000": {
+  "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+  "start_ms": 0,
+  "end_ms": 4000,
+  "frames": [
+   {
+    "t_ms": 333,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "green Starbucks cup visible",
+    "setting": "indoor",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break?"
+   },
+   {
+    "t_ms": 1000,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "green Starbucks cup visible",
+    "setting": "indoor",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 1666,
+    "camera_view": "front",
+    "subject_orientation": "facing camera",
+    "product_visibility": "green Starbucks cup visible",
+    "setting": "indoor",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 2333,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 3000,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 3666,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   }
+  ],
+  "window_summary": "The video transitions from a front-facing shot of a person holding a Starbucks cup indoors to a close-up shot of a hand using a mobile app outdoors. Captions are visible throughout the entire sequence."
+ },
+ "media/starbucks/scheduled-pickup-1094349916323568.mp4#0-4033": {
+  "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+  "start_ms": 0,
+  "end_ms": 4033,
+  "frames": [
+   {
+    "t_ms": 336,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "green iced drink in clear cup visible in hand",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break?"
+   },
+   {
+    "t_ms": 1008,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "green iced drink in clear cup visible in hand",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 1680,
+    "camera_view": "three-quarter front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "green iced drink in clear cup visible in hand",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 2352,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "hand holding a smartphone and keys",
+    "setting": "outdoor, daylight",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 3024,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "hand holding a smartphone and keys",
+    "setting": "outdoor, daylight",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 3696,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "hand holding a smartphone and keys",
+    "setting": "outdoor, daylight",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   }
+  ],
+  "window_summary": "The video transitions from a person holding a Starbucks drink indoors to a close-up of a hand holding a phone and keys outdoors. Text captions promoting Starbucks Rewards and ordering ahead are visible throughout the window."
+ },
+ "media/starbucks/scheduled-pickup-1094349916323568.mp4#0-10005": {
+  "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+  "start_ms": 0,
+  "end_ms": 10005,
+  "frames": [
+   {
+    "t_ms": 833,
+    "camera_view": "close-up of product",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "Starbucks cup visible in hand",
+    "setting": "indoor, likely a cafe",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+   },
+   {
+    "t_ms": 2501,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "outdoor, sunny day",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+   },
+   {
+    "t_ms": 4168,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "close-up of coffee liquid",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC]"
+   },
+   {
+    "t_ms": 5836,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "close-up of coffee liquid",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Pick the time that works for you Pickup time 3-6 mins or schedule ASAP in 3-6 mins 11:10-11:15 11:15-11:20"
+   },
+   {
+    "t_ms": 7503,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "close-up of coffee liquid",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+   },
+   {
+    "t_ms": 9171,
+    "camera_view": "close-up of product",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "close-up of coffee liquid",
+    "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Download the app and join At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+   }
+  ],
+  "window_summary": "The video features a mix of a person holding a Starbucks cup and close-up shots of coffee, with prominent on-screen text throughout explaining the Starbucks Rewards app features."
+ },
+ "media/stripe/get-paid-without-code-956203527035969.mp4#0-6300": {
+  "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+  "start_ms": 0,
+  "end_ms": 6300,
+  "frames": [
+   {
+    "t_ms": 525,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Now that you can build faster"
+   },
+   {
+    "t_ms": 1575,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Now that you can build faster"
+   },
+   {
+    "t_ms": 2625,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Now that you can build faster"
+   },
+   {
+    "t_ms": 3675,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Now that you can build faster"
+   },
+   {
+    "t_ms": 4725,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Launch sooner with Stripe"
+   },
+   {
+    "t_ms": 5775,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital graphic",
+    "on_screen_text": "Launch sooner with Stripe"
+   }
+  ],
+  "window_summary": "The video consists of a series of text cards on a solid purple background with simple animated line graphics. The text transitions from 'Now that you can build faster' to 'Launch sooner with Stripe'."
+ },
+ "media/stripe/get-paid-without-code-956203527035969.mp4#20700-24500": {
+  "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+  "start_ms": 20700,
+  "end_ms": 24500,
+  "frames": [
+   {
+    "t_ms": 21016,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Start selling in minutes with payment links"
+   },
+   {
+    "t_ms": 21650,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Start selling in minutes with payment links"
+   },
+   {
+    "t_ms": 22283,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Start selling in minutes with payment links"
+   },
+   {
+    "t_ms": 22916,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Start selling in minutes with payment links"
+   },
+   {
+    "t_ms": 23550,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Start selling in minutes with payment links"
+   },
+   {
+    "t_ms": 24183,
+    "camera_view": "text card",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Start selling in minutes with payment links"
+   }
+  ],
+  "window_summary": "The window consists entirely of a static text card on a purple background displaying the message 'Start selling in minutes with payment links'."
+ },
+ "media/stripe/share-a-payment-link-1683921193299585.mp4#0-8133": {
+  "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+  "start_ms": 0,
+  "end_ms": 8133,
+  "frames": [
+   {
+    "t_ms": 677,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": "COUNTLESS"
+   },
+   {
+    "t_ms": 2033,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": "CONSULTING"
+   },
+   {
+    "t_ms": 3388,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": "AND I"
+   },
+   {
+    "t_ms": 4744,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": "ACTUALLY"
+   },
+   {
+    "t_ms": 6099,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": "WORK."
+   },
+   {
+    "t_ms": 7455,
+    "camera_view": "front",
+    "subject_orientation": "facing and moving toward camera",
+    "product_visibility": "not visible",
+    "setting": "indoor office",
+    "on_screen_text": "LINKS"
+   }
+  ],
+  "window_summary": "The video features a man speaking directly to the camera in an indoor setting, with changing captions appearing on screen. The dominant camera view is a front-facing shot of the speaker."
+ },
+ "media/stripe/share-a-payment-link-1683921193299585.mp4#21000-25800": {
+  "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+  "start_ms": 21000,
+  "end_ms": 25800,
+  "frames": [
+   {
+    "t_ms": 21400,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Pay with link Or Email Payment method Card Card information MM / YY CVC Cardholder name Country or region Australia WITH AU BECS Direct Debit WeChat Alipay"
+   },
+   {
+    "t_ms": 22200,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Or Email Payment method Card Card information MM / YY CVC Cardholder name Country or region Australia THEY AU BECS Direct Debit WeChat Alipay Save my information for faster checkout"
+   },
+   {
+    "t_ms": 23000,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Or Email Payment method Card AU BECS Direct Debit PREFER WeChat Alipay"
+   },
+   {
+    "t_ms": 23800,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Pay with link Or Email Payment method Card AU BECS Direct Debit WeChat WALLETS, Alipay Continue with Alipay"
+   },
+   {
+    "t_ms": 24600,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Pay with link Or Email Payment method Card AU BECS Direct Debit WeChat LOCAL Alipay After subm will be redirected to securely Continue with Alipay Powered by stripe Terms Privacy"
+   },
+   {
+    "t_ms": 25400,
+    "camera_view": "screen recording",
+    "subject_orientation": "no person",
+    "product_visibility": "not visible",
+    "setting": "digital interface",
+    "on_screen_text": "Pay with link Or Email Payment method Card AU BECS Direct Debit WeChat METHODS. Alipay After subm will be redirected to securely Continue with Alipay Powered by stripe Terms Privacy"
+   }
+  ],
+  "window_summary": "The video shows a screen recording of a digital payment interface being navigated, with various payment methods being selected. Text overlays appear throughout the sequence to highlight different payment options."
+ }
+}
